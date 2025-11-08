@@ -1,0 +1,54 @@
+body {
+    background-color: #f0f4f8; /* Світлий фон */
+    display: flex; /* Увімкнення Flexbox */
+    justify-content: center; /* Центрування по горизонталі */
+    align-items: center; /* Центрування по вертикалі */
+    min-height: 100vh; /* Висота всього екрану */
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.portfolio-card {
+    width: 90%;
+    max-width: 600px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    overflow: hidden;
+}
+
+.card-header {
+    background-color: #ffd700; /* Золотий колір, як у Ангела */
+    color: #333;
+    padding: 20px;
+}
+
+.card-content {
+    padding: 30px;
+    color: #333;
+}
+
+.card-footer {
+    background-color: #e0e0e0;
+    padding: 10px;
+    font-size: 0.8em;
+}
+
+/* Стилі для JS-елемента */
+#checkButton {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none; /* Елемент прихований до натискання кнопки */
+    margin-top: 15px;
+    font-weight: bold;
+    color: #28a745;
+}

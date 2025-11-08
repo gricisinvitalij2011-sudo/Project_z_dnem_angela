@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>З Днем Ангела, Хресний!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="portfolio-card">
+        
+        <header class="card-header">
+            <h1>🎉 З Днем Ангела, Хресний Михайло! 🎉</h1>
+        </header>
+
+        <section class="card-content">
+            <p>Вітаю Вас з Днем Святого Михайла! Нехай Ваш Ангел-охоронець завжди буде поруч.</p>
+            <p><strong>Це моє перше міні-портфоліо, створене на честь Вашого свята!</strong></p>
+            
+            <button id="checkButton">Натисни, щоб побачити моє досягнення!</button>
+            <p id="achievementText" class="hidden">✅ Сьогодні я вивчив Об'єкти, Масиви та Цикли в JavaScript!</p>
+        </section>
+
+        <footer class="card-footer">
+            <p>Від твого хрещеника (майбутнього розробника) 😉</p>
+        </footer>
+
+    </div>
+
+<script>
+    // Це демонстрація DOM-маніпуляції
+    // Ми знаходимо кнопку і елемент, який прихований
+    const button = document.getElementById('checkButton');
+    const achievement = document.getElementById('achievementText');
+
+    // Додаємо "слухача" події: що робити, коли на кнопку натиснуть
+    button.addEventListener('click', function() {
+        // Ми використовуємо знання про Об'єкти та властивості!
+        achievement.style.display = 'block'; // Робимо прихований текст видимим
+        button.textContent = 'Успіх підтверджено!';
+        
+        // Тут міг би бути складний JS-код з Об'єктами та Циклами :)
+    });
+</script> </body>
+</html>
